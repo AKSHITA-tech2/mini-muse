@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Muse</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/frontend/style.css">
+</head>
+<body>
+  <main>
+    <section class="chat">
+      <header id="hello">
+        <h1 id="greeting"></h1>
+        <p id="question">What are we going to do today?</p>
+        <form id="name-form" hidden>
+          <label for="name">What should I call you?</label>
+          <div class="row">
+            <input id="name" maxlength="40" required autocomplete="off">
+            <button>Start</button>
+          </div>
+        </form>
+        <div id="starters">
+          <button>I study best at 6 am</button>
+          <button>Add revise deadlocks for Wednesday</button>
+          <button>What do I have due this week?</button>
+        </div>
+      </header>
+
+      <div id="log" aria-live="polite"></div>
+
+      <form id="composer">
+        <textarea id="message" rows="1" maxlength="4000" placeholder="Message Mini Muse" aria-label="Message"></textarea>
+        <button>Send</button>
+      </form>
+    </section>
+
+    <aside>
+      <section>
+        <h2>What I remember</h2>
+        <ul id="memories"></ul>
+        <div id="similar" role="status" hidden></div>
+      </section>
+      <section>
+        <h2>Tasks</h2>
+        <ul id="tasks"></ul>
+      </section>
+      <p id="forgotten"></p>
+    </aside>
+  </main>
+  <script src="/frontend/app.js"></script>
+</body>
+</html>
